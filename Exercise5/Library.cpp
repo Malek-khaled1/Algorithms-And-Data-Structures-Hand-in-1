@@ -12,7 +12,6 @@ void Library::addBook(int id, int category)
     }
 
     
-    
     if(warning(category))
     {
         std::cout << "Warning! Category: " << category
